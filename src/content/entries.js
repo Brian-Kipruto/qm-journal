@@ -27,6 +27,14 @@ export const entries = [
     date: '2026-05-23',
     tags: ['Foundations', 'Wave function', 'Probability'],
   },
+  {
+    slug: 'lecture-02',
+    number: 'Lecture 02',
+    title: 'The 1D Schrodinger equation',
+    description: "Time Independent Schrodinger Equation in QM (TISE)",
+    date: '2026-12-14',
+    tags: ['Foundations', 'Wave function', 'Probability'],
+  },
 ];
 
 // Helper: look up an entry by slug. Returns undefined if not found.
